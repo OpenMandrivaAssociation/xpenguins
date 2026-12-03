@@ -1,12 +1,12 @@
 Summary: Cute little penguins that walk along the tops of your windows
 Name: xpenguins
 Version: 3.2.4
-Release: 1
+Release: 2
 license: GPL
 Source0: https://sourceforge.net/projects/xpenguins/files/%{name}-%{version}.tar.gz
 
 Group: Toys
-URL: https://xpenguins.seul.org/
+URL: https://www.ratrabbit.nl/ratrabbit/software/xpenguins/index.html
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
